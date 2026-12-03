@@ -25,14 +25,13 @@
 
     <plugin.version.clean>3.5.0</plugin.version.clean>
     <plugin.version.source>3.4.0</plugin.version.source>
-    <plugin.version.compiler>3.15.0</plugin.version.compiler>
-    <plugin.version.jar>3.5.0</plugin.version.jar>
+    <plugin.version.compiler>3.16.0</plugin.version.compiler>
+    <plugin.version.jar>3.5.1</plugin.version.jar>
     <plugin.version.javadoc>3.12.0</plugin.version.javadoc>
-    <!-- bndlib 7.0.0 (bundled in 6.0.2) supports up to Java 21 class files; keeping version.java=21 ensures compatibility -->
-    <plugin.version.maven-bundle>6.1.0</plugin.version.maven-bundle>
+    <!-- bndlib 7.4.0 (bundled in 6.2.0) supports Java 21 class files and newer -->
+    <plugin.version.maven-bundle>6.2.0</plugin.version.maven-bundle>
 
-
-    <plugin.version.deploy>3.1.4</plugin.version.deploy>
+    <plugin.version.deploy>3.2.0</plugin.version.deploy>
     <plugin.version.assembly>3.8.0</plugin.version.assembly>
     <plugin.version.ejb>3.3.0</plugin.version.ejb>
     <plugin.version.war>3.5.1</plugin.version.war>
@@ -40,8 +39,6 @@
     <plugin.version.rar>3.1.0</plugin.version.rar>
     <plugin.version.gpg>3.2.8</plugin.version.gpg>
     <plugin.version.release>3.3.1</plugin.version.release>
-    <plugin.version.nexus-staging>1.7.0</plugin.version.nexus-staging>
-    <plugin.version.central-publishing>0.11.0</plugin.version.central-publishing>
 
     <project.scm.id>github</project.scm.id>
   </properties>
